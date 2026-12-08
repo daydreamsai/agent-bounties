@@ -1,7 +1,7 @@
 # Approval Risk Auditor
 
 **Bounty:** [#5](https://github.com/daydreamsai/agent-bounties/issues/5)  
-**Live deployment:** https://five-bugs-cough.loca.lt  
+**Live deployment:** https://ripe-terms-tickle.loca.lt  
 **x402 invoke:** `POST /entrypoints/audit/invoke` (0.05 USDC on Base)  
 **Solana wallet (payout):** `7NqiGYTUh2SwdXK5VjBhxAz8UtfRZkUma7y6oBT55FP7`
 
